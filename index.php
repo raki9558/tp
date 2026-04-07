@@ -9,7 +9,8 @@
 
 <h2>Mon Blog</h2>
 
-<?php
+<?
+//page d'accueil
 $messages = [];
 
 if(isset($_POST['publier'])){
