@@ -1,6 +1,6 @@
 # Bloc
 
-Une application simple qui permet aux utilisateur de publier des message ou des articles sur internet
+Une application web simple qui permet aux utilisateur de publier des message ou des articles sur internet
 
 ## Technologies utilisées
 - PHP
